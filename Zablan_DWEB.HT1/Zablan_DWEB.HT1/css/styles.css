@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:900|Raleway:500,700");
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #2c1810;
+  color: #faedcd;
+  margin: 0px;
+  background-image: url("../img/coffee.png");
+  background-size: 245px 380px;
+  background-position: right top;
+  background-repeat: repeat-y;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  padding: 10px 20px 12px 20px;
+  margin: 0px;
+  color: #d4a373;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 20px;
+  margin: 0px;
+}
+
+p {
+  padding: 6px 20px 6px 20px;
+  margin: 0px;
+}
+
+table {
+  background-color: #2c1810;
+  margin: 10px 20px;
+  padding: 5px;
+  border: 1px solid #faedcd;
+  border-spacing: 0px;
+}
+  
+th {
+  text-transform: uppercase;
+  text-align: left;
+  font-size: 0.75em;
+  letter-spacing: 0.2em;
+  padding: 5px 10px;
+  background-color: #faedcd;
+  color: #2c1810;
+}
+  
+td {
+  padding: 5px 10px;
+}
+
+a {
+  color: #faedcd;
+  letter-spacing: 1px;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+}
+
+nav {
+  padding: 0.5em 1.2em;
+  background-color: #1f100a;
+}
+
+nav a {
+  text-transform: uppercase;
+  padding: .5em;
+}
+
+nav a:hover {
+  color: #d4a373;
+}
+ 
+.button {
+  background-color: #faedcd;
+  color: #2c1810;
+  border-color: #faedcd;
+  border-radius: 300px;
+  transition: .3s background-color linear;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #d4a373;
+  color: #2c1810;
+}
+  
+.offer {
+  text-transform: uppercase;  
+}
+
+.saving-circle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background-color: #d4a373;
+  color: #2c1810;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+footer {
+  background-color: #1f100a;
+  padding: 10px 20px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
